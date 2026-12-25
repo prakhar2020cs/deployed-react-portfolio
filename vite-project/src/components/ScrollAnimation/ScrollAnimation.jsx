@@ -7,17 +7,22 @@ const ScrollAnimation = ({ children, className, delay = 0 }) => {
   useEffect(() => {
     if (!element) return;
 
+    let timer;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setTimeout(() => setIsVisible(true), delay * 1000);
+          timer = setTimeout(() => setIsVisible(true), delay * 1000);
+          observer.unobserve(element);
         }
       },
       { threshold: 0.1 }
     );
 
     observer.observe(element);
-    return () => observer.unobserve(element);
+    return () => {
+      clearTimeout(timer);
+      observer.disconnect();
+    };
   }, [element, delay]);
 
   return (
@@ -25,7 +30,7 @@ const ScrollAnimation = ({ children, className, delay = 0 }) => {
       ref={setElement}
       className={`${className || ''} ${isVisible ? 'animate-fadeInUp' : 'opacity-0 translate-y-12'}`}
       style={{
-        transition: `all 0.6s cubic-bezier(0.22, 0.61, 0.36, 1) ${delay}s`
+        transition: `all 0.35s cubic-bezier(0.22, 0.61, 0.36, 1) ${delay}s`
       }}
     >
       {children}

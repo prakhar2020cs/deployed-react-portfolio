@@ -1,5 +1,40 @@
 [
   {
+    "title": "React",
+    "imageSrc": "skills/react.png",
+    "category": "frontend"
+  },
+  {
+    "title": "ASP.NET Core",
+    "imageSrc": "skills/dotnet.png",
+    "category": "backend"
+  },
+  {
+    "title": "Entity Framework",
+    "imageSrc": "skills/entityframework.svg",
+    "category": "backend"
+  },
+  {
+    "title": "SQL",
+    "imageSrc": "skills/sql.png",
+    "category": "database"
+  },
+  {
+    "title": "Redux-Toolkit",
+    "imageSrc": "skills/redux.png",
+    "category": "frontend"
+  },
+  {
+    "title": "Dapper",
+    "imageSrc": "skills/dapper.svg",
+    "category": "backend"
+  },
+  {
+    "title": "MS SQL Server",
+    "imageSrc": "skills/mssql.svg",
+    "category": "database"
+  },
+  {
     "title": "HTML",
     "imageSrc": "skills/html.png",
     "category": "frontend"
@@ -15,18 +50,18 @@
     "category": "frontend"
   },
   {
-    "title": "React",
-    "imageSrc": "skills/react.png",
+    "title": "Bootstrap",
+    "imageSrc": "skills/bootstrap.png",
     "category": "frontend"
+  },
+  {
+    "title": "MongoDB",
+    "imageSrc": "skills/mongodb.png",
+    "category": "database"
   },
   {
     "title": "Next.js",
     "imageSrc": "skills/nextjs.png",
-    "category": "frontend"
-  },
-  {
-    "title": "Redux-Toolkit",
-    "imageSrc": "skills/redux.png",
     "category": "frontend"
   },
   {
@@ -35,58 +70,23 @@
     "category": "frontend"
   },
   {
-    "title": "Bootstrap",
-    "imageSrc": "skills/bootstrap.png",
-    "category": "frontend"
-  },
-  {
-    "title": "ASP.NET Core",
-    "imageSrc": "skills/dotnet.png",
-    "category": "backend"
-  },
-  {
-    "title": "Entity Framework",
-    "imageSrc": "skills/entityframework.png",
-    "category": "backend"
-  },
-  {
-    "title": "Dapper",
-    "imageSrc": "skills/dapper.png",
-    "category": "backend"
-  },
-  {
-    "title": "SQL",
-    "imageSrc": "skills/sql.png",
-    "category": "database"
-  },
-  {
-    "title": "MS SQL Server",
-    "imageSrc": "skills/mssql.png",
-    "category": "database"
-  },
-  {
-    "title": "MongoDB",
-    "imageSrc": "skills/mongodb.png",
-    "category": "database"
-  },
-  {
     "title": "GitHub",
-    "imageSrc": "skills/github.png",
+    "imageSrc": "skills/github.svg",
     "category": "other"
   },
   {
     "title": "Git",
-    "imageSrc": "skills/git.png",
+    "imageSrc": "skills/git.svg",
     "category": "other"
   },
   {
     "title": "VScode",
-    "imageSrc": "skills/vscode.png",
+    "imageSrc": "skills/vscode.svg",
     "category": "other"
   },
   {
     "title": "PWA",
-    "imageSrc": "skills/pwa.png",
+    "imageSrc": "skills/pwa.svg",
     "category": "other"
   }
 ]

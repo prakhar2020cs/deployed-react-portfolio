@@ -1,26 +1,27 @@
 [
     {
-        "role": "Software-Associate",
+        "role": "Software Engineer",
+        "organisation": "MishInfotech",
+        "startDate": "Aug, 2025",
+        "endDate": "Present",
+        "experiences": [
+            "Developed responsive React.js applications and migrated a legacy Angular application to React, integrating existing .NET APIs.",
+            "Built a Progressive Web App with offline support, service workers, Redux Toolkit, and IndexedDB persistence.",
+            "Enhanced legacy APIs with secure account activation and stronger backend validations.",
+            "Reduced heavy-load API response time by approximately 13% by resolving N+1 queries, reducing database round-trips, and adding caching.",
+            "Configured CI/CD with GitHub Actions for Azure App Service and Azure SQL Database."
+        ],
+        "imageSrc": "history/mish.png"
+    },
+    {
+        "role": "Software Associate",
         "organisation": "Webninjaz",
         "startDate": "Nov, 2024",
         "endDate": "Apr, 2025",
         "experiences": [
-            "Developed responsive, pixel-perfect websites based on high-fidelity Figma designs.",
-            "Implemented dynamic data integration and secure token-based authentication in Next.js apps.",
-            "Built full-stack CRUD applications using MongoDB and RESTful APIs."
+            "Developed responsive websites from Figma designs using HTML, CSS, JavaScript, and React.js.",
+            "Built ASP.NET Core Web APIs with token-based authentication and SQL Server CRUD workflows."
         ],
         "imageSrc": "history/webninjaz.png"
-    },
-    {
-        "role": ".NET Trainee",
-        "organisation": "MishInfotech",
-        "startDate": "Aug, 2024",
-        "endDate": "Present",
-        "experiences": [
-            "Migrated legacy Angular applications to React.js, integrating .NET backend APIs.",
-            "Built PWAs with offline support, service workers, and Redux Toolkit.",
-            "Modernized legacy APIs and optimized heavy-load response times by ~13% (30s → 26s)."
-        ],
-        "imageSrc": "history/mish.png"
     }
 ]

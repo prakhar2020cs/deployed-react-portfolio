@@ -1,22 +1,21 @@
 import { getImageUrl } from '../../utils';
 import { useTypewriter } from '../../hooks/useTypewriter';
 import styles from "./Hero.module.css";
-import { FaGithub, FaLinkedin, FaTwitter, FaDownload } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaDownload } from 'react-icons/fa';
 
 function Hero() {
   const roles = [
-    "React Specialist",
-    "ASP.NET Core Developer"
+    "Full-Stack Developer",
+    "ASP.NET Core Developer",
+    "React Developer"
   ];
 
-  const currentRole = useTypewriter(roles.join(' '), 150, 2000);
+  const currentRole = useTypewriter(roles.join(' | '), 80, 1600);
 
   const handleDownloadResume = () => {
-    // In a real app, this would point to your actual resume file
     const link = document.createElement('a');
-    link.href = 'https://drive.google.com/file/d/1EybPIEJaz6BxG2iQrUr6lckUzA_ItPfc/view?usp=drive_link'; // Update this path to your actual resume
+    link.href = '/resume/Prakhar_Sharma_Resume.pdf';
     link.download = 'Prakhar-Sharma-Resume.pdf';
-    link.target = '_blank';
     link.click();
     
   };
@@ -39,7 +38,7 @@ function Hero() {
         <h1 className={styles.title}>Hi, I'm Prakhar Sharma</h1>
         <h2 className={styles.subtitle}>{currentRole}</h2>
         <p className={styles.description}>
-          Full-Stack Developer with 1+ year of experience building scalable web applications using ASP.NET Core, React.js, and SQL Server. Strong backend expertise in designing RESTful APIs, implementing authentication, authorization, and applying clean architecture.
+          Full-stack developer with 2 years of experience building enterprise applications using ASP.NET Core, Entity Framework Core, React.js, and SQL Server. Experienced in REST APIs, secure workflows, database optimization, and offline-first applications.
         </p>
         <div className={styles.buttons}>
           <button className={styles.primaryBtn} onClick={handleDownloadResume}>
@@ -68,14 +67,6 @@ function Hero() {
             className={styles.socialLink}
           >
             <FaLinkedin />
-          </a>
-          <a
-            href="https://twitter.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.socialLink}
-          >
-            <FaTwitter />
           </a>
         </div>
       </div>

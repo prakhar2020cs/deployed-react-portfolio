@@ -15,16 +15,16 @@ function App() {
       <Particles />
       <Navbar />
       <Hero />
-      <ScrollAnimation delay={0.2}>
+      <ScrollAnimation delay={0.05}>
         <Skills />
       </ScrollAnimation>
-      <ScrollAnimation delay={0.3}>
+      <ScrollAnimation delay={0.05}>
         <Experience />
       </ScrollAnimation>
-      <ScrollAnimation delay={0.4}>
+      <ScrollAnimation delay={0.05}>
         <Projects />
       </ScrollAnimation>
-      <ScrollAnimation delay={0.6}>
+      <ScrollAnimation delay={0.05}>
         <Contact />
       </ScrollAnimation>
       {/*<About/>*/}

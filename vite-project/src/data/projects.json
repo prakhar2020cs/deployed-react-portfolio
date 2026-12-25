@@ -1,74 +1,28 @@
 [
   {
-    "title": "Autoslide (Work Project)",
-    "imageSrc": "projects/autoslide.png",
-    "description": "Designed and developed a responsive UI/Dashboard in React for Autoslide during my tenure at Webninjaz. Focused on pixel-perfect implementation and interactive components.",
+    "title": "SailClear & RCS",
+    "imageSrc": "projects/sailclear.svg",
+    "description": "Enterprise maritime pre-arrival and clearance platform for vessel operators and government officials, covering vessel, crew, passenger, voyage, customs, and approval workflows.",
     "skills": [
       "React",
-      "JavaScript",
-      "CSS"
-    ]
-  },
-  {
-    "title": "Stocks-Company Dashboard (Work Project)",
-    "imageSrc": "projects/stocks.png",
-    "description": "Created a dynamic stocks dashboard at Webninjaz featuring interactive charts and a modern UI for real-time data visualization.",
-    "skills": [
-      "React",
-      "Charts.js",
-      "JavaScript",
-      "Responsive Design"
-    ]
-  },
-  {
-    "title": "Sailer Notification System (Work Project)",
-    "imageSrc": "projects/sailer.png",
-    "description": "Migrated a legacy Angular application to React for sailor notifications. Implemented offline support using Service Workers and Dexie.js (IndexedDB).",
-    "skills": [
-      "React",
+      "TailwindCSS",
       "Redux Toolkit",
       "ASP.NET Core",
-      "Dexie.js",
-      "PWA",
-      "IndexedDB"
+      "SQL Server",
+      "REST APIs",
+      "Entity Framework",
+      "Dexie.js"
     ]
   },
   {
-    "title": "Leave Management System",
-    "imageSrc": "projects/lms.png",
-    "description": "Full-stack ASP.NET Core MVC application for employee leave management. Features role-based access control, Identity, EF Core, and CI/CD via Azure.",
+    "title": "Social Security Contribution System",
+    "imageSrc": "projects/social-security.svg",
+    "description": "Contribution-processing system for employee and employer Provident Fund payments in a Caribbean country, with encryption for payment card details and previously stored sensitive records.",
     "skills": [
       "ASP.NET Core",
-      "EF Core",
-      "Identity",
-      "Azure",
-      "CI/CD"
-    ],
-    "source": "https://github.com/prakhar2020cs"
-  },
-  {
-    "title": "Food Webapp",
-    "imageSrc": "projects/food.png",
-    "description": "Complete full-stack CRUD application with JWT authentication, debounced search, and email-based password reset using Next.js and MongoDB.",
-    "skills": [
-      "Next.js",
-      "MongoDB",
-      "JWT",
-      "Edgestore"
-    ],
-    "source": "https://github.com/prakhar2020cs",
-    "demo": "https://food-delivery-psi-cyan.vercel.app/"
-  },
-  {
-    "title": "Document App UI",
-    "imageSrc": "projects/docs.png",
-    "description": "A refined Frontend(UI) for a document storage app, built to demonstrate mastery over React hooks and TailwindCSS layout systems.",
-    "skills": [
-      "React",
-      "TailwindCSS"
-    ],
-    "source": "https://github.com/prakhar2020cs/vite-project/tree/main/src",
-    "demo": "https://lovely-begonia-3ca6f0.netlify.app"
+      "SQL Server",
+      "Entity Framework",
+      "Encryption"
+    ]
   }
-
 ]

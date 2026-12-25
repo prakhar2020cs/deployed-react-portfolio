@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a35"/>
+      <stop offset="1" stop-color="#123a66"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="24" fill="url(#bg)"/>
+  <circle cx="675" cy="85" r="44" fill="#67e8f9" opacity=".16"/>
+  <path d="M0 330 C150 270 250 385 400 325 S650 250 800 310 V450 H0Z" fill="#0ea5e9" opacity=".16"/>
+  <rect x="62" y="70" width="676" height="310" rx="18" fill="#f8fafc"/>
+  <rect x="62" y="70" width="676" height="48" rx="18" fill="#102a43"/>
+  <rect x="62" y="100" width="676" height="18" fill="#102a43"/>
+  <circle cx="88" cy="94" r="6" fill="#67e8f9"/>
+  <circle cx="108" cy="94" r="6" fill="#38bdf8"/>
+  <circle cx="128" cy="94" r="6" fill="#a78bfa"/>
+  <rect x="82" y="138" width="116" height="222" rx="10" fill="#e8eef6"/>
+  <rect x="98" y="158" width="84" height="12" rx="6" fill="#38bdf8"/>
+  <rect x="98" y="188" width="68" height="9" rx="5" fill="#94a3b8"/>
+  <rect x="98" y="216" width="76" height="9" rx="5" fill="#94a3b8"/>
+  <rect x="98" y="244" width="58" height="9" rx="5" fill="#94a3b8"/>
+  <rect x="98" y="272" width="72" height="9" rx="5" fill="#94a3b8"/>
+  <rect x="218" y="138" width="500" height="222" rx="12" fill="#ffffff"/>
+  <text x="242" y="176" fill="#102a43" font-family="Arial, sans-serif" font-size="23" font-weight="700">SailClear Operations</text>
+  <rect x="242" y="198" width="454" height="74" rx="10" fill="#eff6ff"/>
+  <g fill="#0ea5e9">
+    <rect x="264" y="218" width="78" height="34" rx="7"/>
+    <rect x="358" y="218" width="78" height="34" rx="7" opacity=".82"/>
+    <rect x="452" y="218" width="78" height="34" rx="7" opacity=".64"/>
+  </g>
+  <g fill="#ffffff" font-family="Arial, sans-serif" font-size="12" font-weight="700">
+    <text x="284" y="239">VESSELS</text>
+    <text x="377" y="239">CREW</text>
+    <text x="467" y="239">VOYAGE</text>
+  </g>
+  <rect x="242" y="292" width="454" height="48" rx="8" fill="#f1f5f9"/>
+  <path d="M266 330 L310 314 L356 322 L408 298 L458 314 L512 288 L568 308 L674 278" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="674" cy="278" r="8" fill="#0ea5e9"/>
+</svg>

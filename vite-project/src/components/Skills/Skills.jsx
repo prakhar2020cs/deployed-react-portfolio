@@ -1,7 +1,82 @@
 import { useState, useEffect } from 'react';
+import {
+  SiReact,
+  SiHtml5,
+  SiCss3,
+  SiJavascript,
+  SiRedux,
+  SiBootstrap,
+  SiMongodb,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiGit,
+  SiGithub,
+  SiPwa
+} from 'react-icons/si';
 import skillsData from '../../data/skills.json';
 import { getImageUrl } from '../../utils';
 import styles from './Skills.module.css';
+
+const skillIcons = {
+  'React': SiReact,
+  'HTML': SiHtml5,
+  'CSS': SiCss3,
+  'JavaScript': SiJavascript,
+  'Git': SiGit,
+  'GitHub': SiGithub,
+  'MongoDB': SiMongodb,
+  'Redux-Toolkit': SiRedux,
+  'Next.js': SiNextdotjs,
+  'TailwindCSS': SiTailwindcss,
+  'Bootstrap': SiBootstrap,
+  'PWA': SiPwa
+};
+
+const skillLevels = {
+  'React': 88,
+  'ASP.NET Core': 82,
+  'Entity Framework': 78,
+  'SQL': 85,
+  'Redux-Toolkit': 85,
+  'Dapper': 60,
+  'MS SQL Server': 80,
+  'HTML': 95,
+  'CSS': 70,
+  'JavaScript': 85,
+  'Bootstrap': 80,
+  'MongoDB': 50,
+  'Next.js': 50,
+  'TailwindCSS': 50,
+  'GitHub': 85,
+  'Git': 88,
+  'VScode': 92,
+  'PWA': 70,
+  'IndexedDB': 72,
+  'Dexie.js': 78
+};
+
+const getSkillLevel = (skillTitle) => skillLevels[skillTitle] ?? 70;
+
+const SkillLogo = ({ skill }) => {
+  const [imageFailed, setImageFailed] = useState(false);
+  const BrandIcon = skillIcons[skill.title];
+
+  if (skill.imageSrc && !imageFailed) {
+    return (
+      <img
+        src={getImageUrl(skill.imageSrc)}
+        alt={`${skill.title} logo`}
+        onError={() => setImageFailed(true)}
+      />
+    );
+  }
+
+  if (BrandIcon) {
+    return <BrandIcon aria-label={`${skill.title} logo`} />;
+  }
+
+  return <span className={styles.logoInitials}>{skill.title.slice(0, 2).toUpperCase()}</span>;
+};
 
 export const Skills = () => {
   const [activeCategory, setActiveCategory] = useState('all');
@@ -10,7 +85,7 @@ export const Skills = () => {
   // Get unique categories
   const categories = ['all', ...new Set(skillsData.map(skill => skill.category))];
 
-  // Filter skills based on active category
+  // Filter skills without changing the order defined in skills.json
   const filteredSkills = activeCategory === 'all'
     ? skillsData
     : skillsData.filter(skill => skill.category === activeCategory);
@@ -19,7 +94,7 @@ export const Skills = () => {
   useEffect(() => {
     const timer = setTimeout(() => {
       setVisibleSkills(filteredSkills);
-    }, 300);
+    }, 50);
 
     return () => clearTimeout(timer);
   }, [activeCategory, filteredSkills]);
@@ -33,32 +108,6 @@ export const Skills = () => {
       'all': 'All Skills'
     };
     return labels[category] || category;
-  };
-
-  const getSkillLevel = (skillTitle) => {
-    const levels = {
-      'HTML': 95,
-      'CSS': 90,
-      'JavaScript': 85,
-      'React': 88,
-      'Bootstrap': 80,
-      'ASP.NET Core': 82,
-      'Entity Framework': 78,
-      'Dapper': 75,
-      'SQL': 85,
-      'MongoDB': 70,
-      'Next.js': 88,
-      'Redux-Toolkit': 85,
-      'TailwindCSS': 90,
-      'GitHub': 85,
-      'Git': 88,
-      'VScode': 92,
-      'MS SQL Server': 80,
-      'PWA': 80,
-      'IndexedDB': 72,
-      'Dexie.js': 78
-    };
-    return levels[skillTitle] || 70;
   };
 
   return (
@@ -93,17 +142,11 @@ export const Skills = () => {
             className={styles.skillCard}
             key={skill.title}
             style={{
-              animationDelay: `${index * 0.1}s`
+              animationDelay: `${index * 0.03}s`
             }}
           >
             <div className={styles.skillImageContainer}>
-              <img
-                src={getImageUrl(skill.imageSrc)}
-                alt={skill.title}
-                onError={(e) => {
-                  e.target.src = 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>';
-                }}
-              />
+              <SkillLogo skill={skill} />
             </div>
             <h3 className={styles.skillName}>{skill.title}</h3>
             <div className={styles.skillLevel}>
