@@ -23,5 +23,17 @@
             "Built ASP.NET Core Web APIs with token-based authentication and SQL Server CRUD workflows."
         ],
         "imageSrc": "history/webninjaz.png"
+    },
+    {
+        "role": "Full Stack Developer",
+        "organisation": "Basecamp Crew",
+        "startDate": "Sep, 2023",
+        "endDate": "Sep, 2024",
+        "experiences": [
+            "Developed and maintained website pages using React.js.",
+            "Created and maintained REST APIs using ASP.NET Core.",
+            "Integrated frontend components with backend APIs."
+        ],
+        "imageSrc": "history/basecamp.png"
     }
 ]
