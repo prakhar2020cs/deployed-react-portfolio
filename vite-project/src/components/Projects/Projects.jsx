@@ -20,7 +20,7 @@ export const Projects = () => {
     return {
       totalProjects: projectsData.length,
       technologies: new Set(projectsData.flatMap(p => p.skills)).size,
-      yearsOfExperience: '2' // You can calculate this dynamically
+      yearsOfExperience: '3' // You can calculate this dynamically
     };
   };
 

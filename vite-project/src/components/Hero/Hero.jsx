@@ -38,7 +38,7 @@ function Hero() {
         <h1 className={styles.title}>Hi, I'm Prakhar Sharma</h1>
         <h2 className={styles.subtitle}>{currentRole}</h2>
         <p className={styles.description}>
-          Full-stack developer with 2 years of experience building enterprise applications using ASP.NET Core, Entity Framework Core, React.js, and SQL Server. Experienced in REST APIs, secure workflows, database optimization, and offline-first applications.
+          Full-stack developer with 3 years of experience building enterprise applications using ASP.NET Core, Entity Framework Core, React.js, and SQL Server. Experienced in REST APIs, secure workflows, database optimization, and offline-first applications.
         </p>
         <div className={styles.buttons}>
           <button className={styles.primaryBtn} onClick={handleDownloadResume}>
